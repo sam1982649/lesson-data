@@ -1,0 +1,102 @@
+{
+  "groups": [
+    {
+      "id": 1,
+      "title": "Match the Sentence Parts - Killing Time is not a Murder!!!",
+      "source": "student_book",
+      "source_text": "Killing Time is not a Murder!!!",
+      "section": "Reading & Vocabulary",
+      "exercise_letter": null,
+      "question_start": 1,
+      "options": [
+        { "letter": "a", "text": "what they had spent" },
+        { "letter": "b", "text": "more important and valuable than money" },
+        { "letter": "c", "text": "don't really know how to manage time" },
+        { "letter": "d", "text": "in the final exam" },
+        { "letter": "e", "text": "efficiently" },
+        { "letter": "f", "text": "productive ways" }
+      ],
+      "sentences": [
+        {
+          "start": "People can never get back the time",
+          "correct": "a",
+          "question_number": 1,
+          "translation": "لا يمكن للناس أبداً استعادة الوقت الذي أنفقوه"
+        },
+        {
+          "start": "Successful people consider time",
+          "correct": "b",
+          "question_number": 2,
+          "translation": "يعتبر الأشخاص الناجحون الوقت أكثر أهمية وقيمة من المال"
+        },
+        {
+          "start": "People who say they don't have enough time",
+          "correct": "c",
+          "question_number": 3,
+          "translation": "الأشخاص الذين يقولون أنهم لا يملكون وقتاً كافياً لا يعرفون حقاً كيفية إدارة الوقت"
+        },
+        {
+          "start": "Most of our students attain high grades",
+          "correct": "d",
+          "question_number": 4,
+          "translation": "معظم طلابنا يحصلون على درجات عالية في الامتحان النهائي"
+        },
+        {
+          "start": "She knows how to use her time",
+          "correct": "e",
+          "question_number": 5,
+          "translation": "هي تعرف كيف تستخدم وقتها بكفاءة"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Match the Sentence Parts - Hurry up Before the Gates are Shut!",
+      "source": "activity_book",
+      "source_text": "Hurry up Before the Gates are Shut!",
+      "section": "Reading",
+      "exercise_letter": null,
+      "question_start": 1,
+      "options": [
+        { "letter": "a", "text": "had been shut" },
+        { "letter": "b", "text": "to tell his wife" },
+        { "letter": "c", "text": "because he had not learnt the value of time" },
+        { "letter": "d", "text": "it will never come back again" },
+        { "letter": "e", "text": "he felt hot so he sat under a tree" },
+        { "letter": "f", "text": "and collect as much wealth as you can" }
+      ],
+      "sentences": [
+        {
+          "start": "Hani lost a golden chance",
+          "correct": "c",
+          "question_number": 1,
+          "translation": "خسر هاني فرصة ذهبية لأنه لم يتعلم قيمة الوقت"
+        },
+        {
+          "start": "The palace gates",
+          "correct": "a",
+          "question_number": 2,
+          "translation": "كانت بوابات القصر قد أغلقت"
+        },
+        {
+          "start": "Once time is spent",
+          "correct": "d",
+          "question_number": 3,
+          "translation": "بمجرد أن يضيع الوقت، لن يعود أبداً"
+        },
+        {
+          "start": "The king told him to go into the treasury",
+          "correct": "f",
+          "question_number": 4,
+          "translation": "أخبره الملك أن يذهب إلى الخزانة ويجمع ما يستطيع من ثروة"
+        },
+        {
+          "start": "Hani was so happy and rushed home",
+          "correct": "b",
+          "question_number": 5,
+          "translation": "كان هاني سعيداً جداً وأسرع إلى المنزل ليخبر زوجته"
+        }
+      ]
+    }
+  ]
+}
